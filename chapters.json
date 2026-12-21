@@ -1,0 +1,127 @@
+[
+  {
+    "file": "README.md",
+    "title": "Artificial Intelligence: Rich and Knight",
+    "part": "Start"
+  },
+  {
+    "file": "ch01.md",
+    "title": "01. What should count as artificial intelligence?",
+    "part": "I. Problems and search"
+  },
+  {
+    "file": "ch02.md",
+    "title": "02. Modeling a problem as search",
+    "part": "I. Problems and search"
+  },
+  {
+    "file": "ch03.md",
+    "title": "03. Searching with guidance",
+    "part": "I. Problems and search"
+  },
+  {
+    "file": "ch04.md",
+    "title": "04. Designing knowledge representations",
+    "part": "II. Knowledge representation"
+  },
+  {
+    "file": "ch05.md",
+    "title": "05. Expressing knowledge in predicate logic",
+    "part": "II. Knowledge representation"
+  },
+  {
+    "file": "ch06.md",
+    "title": "06. Rule-based representations",
+    "part": "II. Knowledge representation"
+  },
+  {
+    "file": "ch07.md",
+    "title": "07. Reasoning with defeasible knowledge",
+    "part": "II. Knowledge representation"
+  },
+  {
+    "file": "ch08.md",
+    "title": "08. Quantifying uncertain evidence",
+    "part": "II. Knowledge representation"
+  },
+  {
+    "file": "ch09.md",
+    "title": "09. Graphs and frames as general structures",
+    "part": "II. Knowledge representation"
+  },
+  {
+    "file": "ch10.md",
+    "title": "10. Domain-specific structures for meaning",
+    "part": "II. Knowledge representation"
+  },
+  {
+    "file": "ch11.md",
+    "title": "11. Choosing an effective representation",
+    "part": "II. Knowledge representation"
+  },
+  {
+    "file": "ch12.md",
+    "title": "12. Search under opposition",
+    "part": "III. Advanced topics"
+  },
+  {
+    "file": "ch13.md",
+    "title": "13. Planning actions before execution",
+    "part": "III. Advanced topics"
+  },
+  {
+    "file": "ch14.md",
+    "title": "14. Operational tests for understanding",
+    "part": "III. Advanced topics"
+  },
+  {
+    "file": "ch15.md",
+    "title": "15. Turning language into structured meaning",
+    "part": "III. Advanced topics"
+  },
+  {
+    "file": "ch16.md",
+    "title": "16. Coordination among reasoning processes",
+    "part": "III. Advanced topics"
+  },
+  {
+    "file": "ch17.md",
+    "title": "17. How systems acquire reusable knowledge",
+    "part": "III. Advanced topics"
+  },
+  {
+    "file": "ch18.md",
+    "title": "18. Learning with networks of simple units",
+    "part": "III. Advanced topics"
+  },
+  {
+    "file": "ch19.md",
+    "title": "19. Reasoning with everyday knowledge",
+    "part": "III. Advanced topics"
+  },
+  {
+    "file": "ch20.md",
+    "title": "20. Encoding and explaining specialist judgment",
+    "part": "III. Advanced topics"
+  },
+  {
+    "file": "ch21.md",
+    "title": "21. Closing the loop between sensing and action",
+    "part": "III. Advanced topics"
+  },
+  {
+    "file": "ch22.md",
+    "title": "22. Putting the AI program together",
+    "part": "III. Advanced topics"
+  },
+  {
+    "file": "examples.md",
+    "title": "Map-coloring lab in Python and Rust",
+    "part": "Lab and sources"
+  },
+  {
+    "file": "REFERENCES.md",
+    "title": "Edition and references",
+    "part": "Lab and sources"
+  }
+]

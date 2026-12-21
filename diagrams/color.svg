@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="180" viewBox="0 0 650 180" role="img" aria-labelledby="name">
+<title id="name">Map coloring decision process</title>
+<rect width="650" height="180" rx="14" fill="#eaf4fa"/>
+<g stroke="#365972" stroke-width="4"><path d="M46 125L117 46L188 125ZM250 91h50m-12-11 12 11-12 11" fill="none"/></g>
+<g font-family="system-ui,sans-serif" font-size="17" text-anchor="middle" fill="#143043">
+<circle cx="46" cy="125" r="19" fill="#fff"/><circle cx="117" cy="46" r="19" fill="#fff"/><circle cx="188" cy="125" r="19" fill="#8fcaed"/>
+<text x="46" y="131">A</text><text x="117" y="52">B</text><text x="188" y="131">C</text>
+<text x="477" y="59">C has only one color: try it first</text>
+<text x="477" y="94">A and B must use different colors</text>
+<text x="477" y="129">Backtrack if a region has no option</text>
+</g></svg>
